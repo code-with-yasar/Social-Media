@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: #fff;
+    margin-top: 10%;
+}
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.social-icons ul {
+    list-style: none;
+    display: inline-flex;
+    gap: 20px;
+}
+.social-icons ul li {
+    font-size: 32px;
+    padding: 20px;
+    border: 3px solid #000;
+    border-radius: 50%;
+}
+.social-icons ul li:hover:nth-of-type(1) {
+    background: linear-gradient(
+        45deg, 
+        #405DE6, /* Blue */
+        #5851DB, /* Indigo */
+        #833AB4, /* Purple */
+        #C13584, /* Magenta */
+        #E1306C, /* Red */
+        #FD1D1D  /* Orange */
+    );
+    color: #fff;
+    border: 1px solid #fff;
+}
+.social-icons ul li:hover:nth-of-type(2) {
+    background: #25D366;
+    color: #fff;
+    border: 1px double #25D366;
+}
+.social-icons ul li:hover:nth-of-type(3) {
+    background-color: #000000; 
+    color: #fff;
+    border: 1px solid #000;
+}
+.social-icons ul li:hover:nth-of-type(4) {
+    background-color: #0077B5; 
+    color: white; 
+    border: 1px solid #0077B5;
+}
+.social-icons ul li:hover:nth-of-type(5) {
+    background: #1DA1F2;
+    color: #fff;
+    border: 1px solid #1DA1F2;
+}
+.social-icons ul li:hover:nth-of-type(6) {
+    background-color: #1877F2; 
+    color: white;
+    border: 1px solid #1877F2;
+}
